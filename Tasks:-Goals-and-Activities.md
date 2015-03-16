@@ -1,13 +1,13 @@
 | Goal          | achieved by
-|:--------------|:--
+|:--------------|:-----------
 | block found   | find block
 | block nearby  | walk to block, place block
 | item found    | find item, mine block
-| item stored   | pick up item, craft item, smelt item
+| item stored   | pick up, craft, enchant, repair, smelt, brew item
 | item equipped | equip item
 
 | Activity                  | pre-conditions              | post
-|:--------------------------|:----------------------------|:--
+|:--------------------------|:----------------------------|:----
 | find block                |                             | block found
 | walk to block             | block found                 | block nearby
 | place block               | item equipped               | block nearby
@@ -23,15 +23,13 @@
 | place block               | constant   | instant
 | equip item                | constant   | instant\*
 | walk to block             | constant   | instant\*
-| enchant item              | constant   | instant\*
-| repair item               | constant   | instant\*
-| craft item                | constant   | instant\*
+| craft/enchant/repair item | constant   | instant\*
 |                           |            |
 | find item                 | constant   | parallel
 | smelt/brew item           | known time | parallel
 | find block                | background | parallel
 |                           |            |
-| pick up item from ground  | known time | blocking
-| mine block                | known time | blocking  
+| pick up item              | known time | blocking
+| mine block                | known time | blocking
 
 \* *multiple packets*

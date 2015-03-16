@@ -19,17 +19,19 @@
 | equip item                | item stored                 | item equipped
 
 | Activity                  | duration   | execution
-|:--------------------------|:-----------|:--
+|:--------------------------|:-----------|:---------
 | place block               | constant   | instant
 | equip item                | constant   | instant\*
 | walk to block             | constant   | instant\*
-| craft/enchant/repair item | constant   | instant\*
-|                           |            | 
+| enchant item              | constant   | instant\*
+| repair item               | constant   | instant\*
+| craft item                | constant   | instant\*
+|                           |            |
 | find item                 | constant   | parallel
 | smelt/brew item           | known time | parallel
 | find block                | background | parallel
 |                           |            |
 | pick up item from ground  | known time | blocking
-| mine block                | known time | blocking
+| mine block                | known time | blocking  
 
 \* *multiple packets*

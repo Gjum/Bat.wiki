@@ -21,14 +21,14 @@
 | Activity                  | duration   | execution
 |:--------------------------|:-----------|:---------
 | place block               | constant   | instant
-| equip item                | constant   | instant\*
 | walk to block             | constant   | instant\*
-| craft/enchant/repair item | constant   | instant\*
 |                           |            |
 | find entity               | constant   | parallel
 | smelt/brew item           | known time | parallel
 | find block                | background | parallel
 |                           |            |
+| equip item                | known time | blocking
+| craft/enchant/repair item | known time | blocking
 | pick up item              | known time | blocking
 | mine block                | known time | blocking
 

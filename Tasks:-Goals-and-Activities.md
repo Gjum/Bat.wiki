@@ -21,7 +21,6 @@
 | Activity                  | duration   | execution
 |:--------------------------|:-----------|:---------
 | place block               | constant   | instant
-| walk to block             | constant   | instant\*
 |                           |            |
 | find entity               | constant   | parallel
 | smelt/brew item           | known time | parallel
@@ -31,5 +30,4 @@
 | craft/enchant/repair item | known time | blocking
 | pick up item              | known time | blocking
 | mine block                | known time | blocking
-
-\* *multiple packets involved*
+| walk to block             | unknown    | blocking
